@@ -1,0 +1,27 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session data
+.RData
+.RDataTmp
+.Ruserdata
+
+# RStudio project files
+.Rproj.user/
+
+# LaTeX/knitr intermediate files produced when rendering the PDF
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.knit.md
+*.utf8.md
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# Fichiers système
+.DS_Store
+Thumbs.db
